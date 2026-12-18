@@ -2,7 +2,9 @@
 
 OpenGrotto gives a group a place to make a policy request, hear an objection and keep a record of why its position changed. Another group can check the evidence, take a copy and write its own request. Each group speaks for itself.
 
-On GitHub, choose **Code → Download ZIP**, extract the folder and open `index.html` in a browser. The first screen is the **Power line** calculator. Select **Policy workspace** to follow the case below. The examples run on your device without an account.
+**[Walk through the Lakebridge case in Figma](https://www.figma.com/proto/Upl20vXjoKKkD4J8iuXxhC/OpenGrotto-%C2%B7-Who-pays-for-the-power-line-?node-id=1-2&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2)**. Follow a funding promise through an objection, a revised request and a second group’s response. The walkthrough opens without signing in.
+
+To change the figures or draft your own request, choose **Code → Download ZIP** on GitHub, extract the folder and open `index.html` in a browser. The first screen is the **Power line** calculator. Select **Policy workspace** to follow the case below. The examples run on your device without an account.
 
 In fictional Lakebridge, a data centre needs a $12 million power line. The developer has secured $6 million and promises another $3 million if the centre opens. **Who pays the balance if it never opens?**
 
