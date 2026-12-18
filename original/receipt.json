@@ -1,0 +1,29 @@
+{
+  "bills": {
+    "scope": "derived-public-fixture",
+    "fixtureSha256": "86c829904fea238af02794a9ce107ff6043a3415c2389fb88c4d1fb4e38e4398",
+    "fixtureBytes": 400,
+    "fixtureRows": 1,
+    "retainedFields": [
+      "NumberCode",
+      "ParliamentNumber",
+      "SessionNumber",
+      "ShortTitleEn",
+      "LongTitleEn",
+      "StatusNameEn",
+      "PassedSenateThirdReadingDateTime",
+      "ReceivedRoyalAssentDateTime"
+    ],
+    "derivation": "One row and eight named fields selected from the 45-1 LEGISinfo download. The JSON was reserialized for this example.",
+    "source": "https://www.parl.ca/legisinfo/en/bills/json?parlsession=45-1",
+    "upstream": {
+      "sourceUrl": "https://www.parl.ca/legisinfo/en/bills/json?parlsession=45-1",
+      "capturedAt": "2026-12-17T22:39:20.133Z",
+      "sha256": "face0c95b722d2133901c127abf3ada755bd846a35ce1cd0937b4b5285cb923e",
+      "bytes": 1068901,
+      "rows": 211,
+      "rowPointer": "/102",
+      "note": "Recorded metadata for the complete acquisition. The full upstream bytes are not distributed in this fixture."
+    }
+  }
+}

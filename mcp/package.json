@@ -1,0 +1,22 @@
+{
+  "name": "opengrotto-local-mcp-proof",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "demo": "node demo.mjs && node ../sync-example.mjs",
+    "test": "node --test proof.test.mjs knowledge.test.mjs",
+    "serve": "node server.mjs",
+    "source": "node source.mjs",
+    "review": "node review.mjs",
+    "costs": "node costs.mjs && node ../sync-example.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "@modelcontextprotocol/client": "2.6.0",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "snap": "2026-12-17",
+  "scope": "Derived public fixture: three named parliamentary records, selected fields and one roll-call entry. The House counts are the complete official totals.",
+  "records": [
+    {
+      "id": "bill-C-39",
+      "kind": "Bill",
+      "title": "C-39 · Building Canada Strong Act",
+      "subtitle": "Royal assent received",
+      "date": "2026-12-16",
+      "source": "Parliament of Canada",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
+      "body": "An Act respecting certain measures to strengthen the economy",
+      "fields": {
+        "Session": "45-1",
+        "Status": "Royal assent received"
+      },
+      "times": [
+        [
+          "House First Reading",
+          "2026-09-21"
+        ],
+        [
+          "House Second Reading",
+          "2026-10-08"
+        ],
+        [
+          "House Third Reading",
+          "2026-12-03"
+        ],
+        [
+          "Senate First Reading",
+          "2026-12-03"
+        ],
+        [
+          "Senate Second Reading",
+          "2026-12-10"
+        ],
+        [
+          "Senate Third Reading",
+          "2026-12-16"
+        ],
+        [
+          "Royal Assent",
+          "2026-12-16"
+        ]
+      ]
+    },
+    {
+      "id": "vote-239",
+      "kind": "House vote",
+      "title": "Vote 239 · 3rd reading and adoption of Bill C-39, An Act respecting certain measures to strengthen the economy",
+      "subtitle": "Agreed To · 169 yeas, 153 nays",
+      "date": "2026-12-03",
+      "source": "House of Commons",
+      "url": "https://www.ourcommons.ca/Members/en/votes/45/1/239",
+      "body": "Third reading of Bill C-39. This fixture retains the official totals and a single named House entry.",
+      "fields": {
+        "Session": "45-1",
+        "Yeas": 169,
+        "Nays": 153,
+        "Paired": 6,
+        "Decision": "Agreed To"
+      },
+      "roll": [
+        [
+          "mp-72029",
+          "Dan Albas",
+          "Nay",
+          "Okanagan Lake West—South Kelowna"
+        ]
+      ]
+    },
+    {
+      "id": "mp-72029",
+      "kind": "MP",
+      "title": "Dan Albas",
+      "subtitle": "Okanagan Lake West—South Kelowna · British Columbia",
+      "date": "",
+      "source": "House of Commons",
+      "url": "https://www.ourcommons.ca/members/en/72029",
+      "body": "Member listed by the House of Commons on 17 December 2026.",
+      "fields": {
+        "Riding": "Okanagan Lake West—South Kelowna",
+        "Province": "British Columbia",
+        "Person ID": "72029"
+      }
+    }
+  ]
+}

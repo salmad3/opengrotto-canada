@@ -1,0 +1,53 @@
+{
+  "schema": "opengrotto.grid-costs-run.v1",
+  "transport": "stdio",
+  "client": "outside-cost-client",
+  "server": "opengrotto-canada",
+  "tool": "check_grid_costs",
+  "arguments": {
+    "cost": 12000000,
+    "secured": 6000000,
+    "conditional": 3000000
+  },
+  "result": {
+    "schema": "opengrotto.grid-costs.v1",
+    "currency": "CAD",
+    "inputs": {
+      "cost": 12000000,
+      "secured": 6000000,
+      "conditional": 3000000
+    },
+    "preOpeningExposure": 6000000,
+    "firm": {
+      "covered": 6000000,
+      "gap": 6000000,
+      "percent": 50,
+      "conditionalCounted": false
+    },
+    "fulfilled": {
+      "covered": 9000000,
+      "gap": 3000000,
+      "percent": 75,
+      "conditionalCounted": true
+    },
+    "payer": "unknown",
+    "assumption": "The conditional amount counts only if the payment condition is fulfilled. The model assigns no payer for the uncovered balance.",
+    "scenario": "Lakebridge is a fictional exercise. The numeric inputs are illustrative amounts supplied by the caller.",
+    "officialContext": {
+      "publisher": "Ontario Ministry of Energy and Mines",
+      "noticeId": "026-1279",
+      "title": "Energy Proposals in the Strengthening Sovereignty and Affordability Act, 2026",
+      "url": "https://ero.ontario.ca/notice/026-1279",
+      "posted": "2026-12-07",
+      "updated": "2026-12-09",
+      "consultationCloses": "2027-01-21",
+      "stage": "Proposed framework at the December 9, 2026 update.",
+      "illustration": "All amounts are illustrative inputs for the fictional Lakebridge grid-upgrade exercise or a separate adaptation. They are supplied by the record’s author."
+    },
+    "scope": [
+      "The notice proposes authority for a future data-centre cost recovery framework. It supplies none of the scenario amounts.",
+      "The gap is the portion of the illustrative cost left uncovered in the selected scenario. The model does not assign this cost to households, a utility or a developer.",
+      "A conditional amount only counts in the fulfilled scenario. No contract, fulfilment, payment, tariff or actual project cost is verified."
+    ]
+  }
+}
